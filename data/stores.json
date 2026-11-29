@@ -1,12 +1,12 @@
 {
- "sweptAt": 1795903258538,
+ "sweptAt": 1795963971523,
  "rows": [
   {
    "name": "Amara Chicken Factory",
    "rating": "100%",
    "rv": 1.0,
    "rc": 10,
-   "fee": 3.99,
+   "fee": 4.43,
    "dist": "2.4km",
    "tags": [
     "Pollo"
@@ -33,9 +33,9 @@
    ],
    "group": "Internacional",
    "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "antiguo-pollo-frito-san-sebastian",
    "promo": null,
    "n": 2
@@ -45,7 +45,7 @@
    "rating": "100%",
    "rv": 1.0,
    "rc": 14,
-   "fee": 3.99,
+   "fee": 4.58,
    "dist": "2.9km",
    "tags": [
     "Asiática"
@@ -53,8 +53,8 @@
    "group": "Tailandés / chino",
    "exotic": true,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
+   "when": "Programar para: 19:00",
+   "next": 1795975200000,
    "slug": "bar-etorri-donostia-san-sebastian",
    "promo": null,
    "n": 3
@@ -63,17 +63,17 @@
    "name": "Bar La Negra",
    "rating": "100%",
    "rv": 1.0,
-   "rc": 21,
-   "fee": 3.99,
+   "rc": 22,
+   "fee": 4.43,
    "dist": "2.5km",
    "tags": [
     "Grill"
    ],
    "group": "Alta cocina / grill",
    "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795951800000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "bar-la-negra-donostia-san-sebastian",
    "promo": null,
    "n": 4
@@ -83,16 +83,16 @@
    "rating": "100%",
    "rv": 1.0,
    "rc": 17,
-   "fee": 3.99,
+   "fee": 4.43,
    "dist": "2.6km",
    "tags": [
     "Mediterránea"
    ],
    "group": "Mediterráneo / español",
    "exotic": false,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795942800000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "divinumgastroteka-san-sebastian",
    "promo": null,
    "n": 5
@@ -101,8 +101,8 @@
    "name": "Enxalao",
    "rating": "100%",
    "rv": 1.0,
-   "rc": 73,
-   "fee": 4.99,
+   "rc": 72,
+   "fee": 5.58,
    "dist": "3.9km",
    "tags": [
     "Saludable",
@@ -113,7 +113,7 @@
    "exotic": true,
    "status": "SCHEDULABLE",
    "when": "Programar para: Mañana",
-   "next": 1795941000000,
+   "next": 1796027400000,
    "slug": "enxalao-san-sebastian",
    "promo": null,
    "n": 6
@@ -123,7 +123,7 @@
    "rating": "100%",
    "rv": 1.0,
    "rc": 17,
-   "fee": 3.99,
+   "fee": 4.58,
    "dist": "2.9km",
    "tags": [
     "Desayuno",
@@ -143,17 +143,17 @@
    "name": "La Mera Mera",
    "rating": "100%",
    "rv": 1.0,
-   "rc": 50,
-   "fee": 2.99,
+   "rc": 52,
+   "fee": 3.36,
    "dist": "1.8km",
    "tags": [
     "Mexicana"
    ],
    "group": "Mexicano",
    "exotic": true,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795953600000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "la-mera-mera-sansebastian",
    "promo": null,
    "n": 8
@@ -163,7 +163,7 @@
    "rating": "100%",
    "rv": 1.0,
    "rc": 12,
-   "fee": 2.99,
+   "fee": 3.31,
    "dist": "1.6km",
    "tags": [
     "Hamburguesas",
@@ -173,8 +173,8 @@
    "group": "Alta cocina / grill",
    "exotic": true,
    "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795955400000,
+   "when": "Cerrado hasta las 20:30",
+   "next": 1795980600000,
    "slug": "la-rebotika-sansebastian",
    "promo": null,
    "n": 9
@@ -183,7 +183,7 @@
    "name": "L'Vecchia",
    "rating": "100%",
    "rv": 1.0,
-   "rc": 82,
+   "rc": 84,
    "fee": 2.5,
    "dist": "2.2km",
    "tags": [
@@ -193,7 +193,7 @@
    "group": "Pizza / italiano",
    "exotic": false,
    "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
+   "when": "Cerrado hasta las 19:30",
    "next": 1795977000000,
    "slug": "lvecchia-amara-san-sebastian",
    "promo": null,
@@ -203,7 +203,7 @@
    "name": "Marrua",
    "rating": "100%",
    "rv": 1.0,
-   "rc": 40,
+   "rc": 41,
    "fee": 2.0,
    "dist": "1.3km",
    "tags": [
@@ -213,7 +213,7 @@
    "group": "Hamburguesas",
    "exotic": false,
    "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
+   "when": "Cerrado hasta las 19:30",
    "next": 1795977000000,
    "slug": "marrua-donostia-san-sebastian",
    "promo": null,
@@ -223,8 +223,8 @@
    "name": "La tortilla de Mundukuona",
    "rating": "100%",
    "rv": 1.0,
-   "rc": 17,
-   "fee": 3.49,
+   "rc": 20,
+   "fee": 3.86,
    "dist": "1.9km",
    "tags": [
     "Mediterránea",
@@ -232,9 +232,9 @@
    ],
    "group": "Mediterráneo / español",
    "exotic": false,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795939200000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "mundukuona-san-sebastian",
    "promo": null,
    "n": 12
@@ -244,7 +244,7 @@
    "rating": "100%",
    "rv": 1.0,
    "rc": 10,
-   "fee": 2.99,
+   "fee": 3.31,
    "dist": "1.5km",
    "tags": [
     "Americana",
@@ -254,8 +254,8 @@
    "group": "Hamburguesas",
    "exotic": false,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795942800000,
+   "when": "Programar para: 18:30",
+   "next": 1795973400000,
    "slug": "munto-berri-san-sebastian",
    "promo": null,
    "n": 13
@@ -264,7 +264,7 @@
    "name": "Oilo Toki",
    "rating": "100%",
    "rv": 1.0,
-   "rc": 14,
+   "rc": 15,
    "fee": 0.99,
    "dist": "400m",
    "tags": [
@@ -274,31 +274,11 @@
    "group": "Pizza / italiano",
    "exotic": false,
    "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
+   "when": "Cerrado hasta las 19:00",
    "next": 1795975200000,
    "slug": "oilo-toki-donostia-san-sebastian",
    "promo": null,
    "n": 14
-  },
-  {
-   "name": "Pizza Berri",
-   "rating": "100%",
-   "rv": 1.0,
-   "rc": 41,
-   "fee": 2.99,
-   "dist": "1.5km",
-   "tags": [
-    "Italiana",
-    "Pizza"
-   ],
-   "group": "Pizza / italiano",
-   "exotic": false,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795955400000,
-   "slug": "pizza-berri-donostia-san-sebastian",
-   "promo": null,
-   "n": 15
   },
   {
    "name": "Pizzágoras",
@@ -314,18 +294,18 @@
    "group": "Pizza / italiano",
    "exotic": false,
    "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
+   "when": "Cerrado hasta las 19:00",
    "next": 1795975200000,
    "slug": "pizzagoras-donostia-san-sebastian",
    "promo": null,
-   "n": 16
+   "n": 15
   },
   {
    "name": "Pizzería Don Lukas",
    "rating": "100%",
    "rv": 1.0,
    "rc": 29,
-   "fee": 3.99,
+   "fee": 4.58,
    "dist": "2.8km",
    "tags": [
     "Pizza"
@@ -337,14 +317,14 @@
    "next": null,
    "slug": "pizzeria-don-lukas-san-sebastian",
    "promo": null,
-   "n": 17
+   "n": 16
   },
   {
    "name": "Sandwich LAB",
    "rating": "100%",
    "rv": 1.0,
-   "rc": 27,
-   "fee": 3.99,
+   "rc": 28,
+   "fee": 4.58,
    "dist": "2.8km",
    "tags": [
     "Bocadillos",
@@ -353,70 +333,53 @@
    "group": "Hamburguesas",
    "exotic": false,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Lunes",
+   "when": "Programar para: Mañana",
    "next": 1796036400000,
    "slug": "sandwich-lab-donostia-san-sebastian",
    "promo": null,
-   "n": 18
-  },
-  {
-   "name": "Suk Lab",
-   "rating": "100%",
-   "rv": 1.0,
-   "rc": 14,
-   "fee": 2.99,
-   "dist": "1.6km",
-   "tags": [
-    "Hamburguesas",
-    "Internacional"
-   ],
-   "group": "Internacional",
-   "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795951800000,
-   "slug": "suk-lab-san-sebastian",
-   "promo": null,
-   "n": 19
+   "n": 17
   },
   {
    "name": "Sutan Dago Menú",
    "rating": "100%",
    "rv": 1.0,
    "rc": 52,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3.1km",
    "tags": [
     "Mediterránea"
    ],
    "group": "Mediterráneo / español",
    "exotic": false,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795942800000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "sutan-dator-menu-donostia-san-sebastian",
    "promo": null,
-   "n": 20
+   "n": 18
   },
   {
-   "name": "Taquería Kursaal",
-   "rating": "100%",
-   "rv": 1.0,
-   "rc": 60,
-   "fee": 4.99,
-   "dist": "3.6km",
+   "name": "Pizza Y Pollo Peri Peri",
+   "src": "je",
+   "url": "https://www.just-eat.es/restaurants-pizza-y-pollo-peri-peri-lasarte-oria/menu",
+   "rating": "5,0★",
+   "rv": 1,
+   "rc": 8,
+   "fee": 4,
+   "min": 30,
+   "dist": "2.9km",
    "tags": [
-    "Mexicana",
-    "Alta Cocina"
+    "Pollo",
+    "Pizza"
    ],
-   "group": "Mexicano",
-   "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795953600000,
-   "slug": "taqueria-kursaal-san-sebastian",
+   "group": "Pizza / italiano",
+   "exotic": false,
+   "status": "OPEN",
+   "when": "",
+   "next": 1796040000000,
    "promo": null,
-   "n": 21
+   "slug": "je-pizza-y-pollo-peri-peri-lasarte-oria",
+   "n": 19
   },
   {
    "name": "Ñam Bentaberri",
@@ -436,39 +399,16 @@
    "exotic": false,
    "status": "CLOSED",
    "when": "",
-   "next": 1795951800000,
+   "next": 1795976100000,
    "promo": null,
    "slug": "je-nam-bentaberri-donostia-san-sebastian",
-   "n": 22
-  },
-  {
-   "name": "Pizza Y Pollo Peri Peri",
-   "src": "je",
-   "url": "https://www.just-eat.es/restaurants-pizza-y-pollo-peri-peri-lasarte-oria/menu",
-   "rating": "5,0★",
-   "rv": 1,
-   "rc": 8,
-   "fee": 4,
-   "min": 30,
-   "dist": "2.9km",
-   "tags": [
-    "Pollo",
-    "Pizza"
-   ],
-   "group": "Pizza / italiano",
-   "exotic": false,
-   "status": "CLOSED",
-   "when": "",
-   "next": 1795953600000,
-   "promo": null,
-   "slug": "je-pizza-y-pollo-peri-peri-lasarte-oria",
-   "n": 23
+   "n": 20
   },
   {
    "name": "Padthaiwok",
    "rating": "99%",
    "rv": 0.997,
-   "rc": 478,
+   "rc": 477,
    "fee": 4.99,
    "dist": "3.7km",
    "tags": [
@@ -478,12 +418,12 @@
    ],
    "group": "Tailandés / chino",
    "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "padthaiwok-san-sebastian",
    "promo": null,
-   "n": 24
+   "n": 21
   },
   {
    "name": "Istambul Antiguo Kebab",
@@ -502,14 +442,14 @@
    "next": null,
    "slug": "istambul-antiguo-kebab-san-sebastian",
    "promo": null,
-   "n": 25
+   "n": 22
   },
   {
    "name": "Caravanserai Café",
    "rating": "99%",
    "rv": 0.995,
-   "rc": 29,
-   "fee": 3.99,
+   "rc": 28,
+   "fee": 4.58,
    "dist": "2.8km",
    "tags": [
     "Hamburguesas",
@@ -518,19 +458,19 @@
    ],
    "group": "Internacional",
    "exotic": true,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795951800000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "caravanserai-cafe-san-sebastian",
    "promo": null,
-   "n": 26
+   "n": 23
   },
   {
    "name": "La Zurri Jatetxea",
    "rating": "99%",
    "rv": 0.995,
    "rc": 71,
-   "fee": 4.99,
+   "fee": 5.58,
    "dist": "3.7km",
    "tags": [
     "Mediterránea"
@@ -538,18 +478,59 @@
    "group": "Mediterráneo / español",
    "exotic": false,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Lunes",
+   "when": "Programar para: Mañana",
    "next": 1796022000000,
    "slug": "la-zurri-jatetxea-san-sebastian",
    "promo": null,
-   "n": 27
+   "n": 24
+  },
+  {
+   "name": "ilcapo",
+   "rating": "99%",
+   "rv": 0.993,
+   "rc": 239,
+   "fee": 2.5,
+   "dist": "4.8km",
+   "tags": [
+    "Hamburguesas",
+    "Saludable",
+    "Pizza"
+   ],
+   "group": "Hamburguesas",
+   "exotic": false,
+   "status": "CLOSED",
+   "when": "Cerrado hasta las 19:30",
+   "next": 1795977000000,
+   "slug": "ll-capo-donosti-donostia-san-sebastian",
+   "promo": null,
+   "n": 25
+  },
+  {
+   "name": "Takuma",
+   "rating": "99%",
+   "rv": 0.993,
+   "rc": 91,
+   "fee": 5.58,
+   "dist": "3.9km",
+   "tags": [
+    "Asiática",
+    "Alta Cocina"
+   ],
+   "group": "Tailandés / chino",
+   "exotic": true,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
+   "slug": "takuma-donostia-san-sebastian",
+   "promo": null,
+   "n": 26
   },
   {
    "name": "Kebab Turkia",
    "rating": "99%",
-   "rv": 0.993,
-   "rc": 19,
-   "fee": 3.99,
+   "rv": 0.992,
+   "rc": 18,
+   "fee": 4.58,
    "dist": "2.7km",
    "tags": [
     "Árabe",
@@ -563,55 +544,14 @@
    "next": null,
    "slug": "kebab-turkia",
    "promo": null,
-   "n": 28
-  },
-  {
-   "name": "Takuma",
-   "rating": "99%",
-   "rv": 0.993,
-   "rc": 92,
-   "fee": 4.99,
-   "dist": "3.9km",
-   "tags": [
-    "Asiática",
-    "Alta Cocina"
-   ],
-   "group": "Tailandés / chino",
-   "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
-   "slug": "takuma-donostia-san-sebastian",
-   "promo": null,
-   "n": 29
-  },
-  {
-   "name": "ilcapo",
-   "rating": "99%",
-   "rv": 0.992,
-   "rc": 240,
-   "fee": 2.5,
-   "dist": "4.8km",
-   "tags": [
-    "Hamburguesas",
-    "Saludable",
-    "Pizza"
-   ],
-   "group": "Hamburguesas",
-   "exotic": false,
-   "status": "OPEN",
-   "when": "",
-   "next": null,
-   "slug": "ll-capo-donosti-donostia-san-sebastian",
-   "promo": null,
-   "n": 30
+   "n": 27
   },
   {
    "name": "Malekon",
    "rating": "99%",
    "rv": 0.992,
    "rc": 27,
-   "fee": 4.99,
+   "fee": 5.58,
    "dist": "4km",
    "tags": [
     "Hamburguesas",
@@ -625,26 +565,45 @@
    "next": null,
    "slug": "malekon-donostia-san-sebastian",
    "promo": null,
-   "n": 31
+   "n": 28
   },
   {
    "name": "Il Gusto",
    "rating": "99%",
-   "rv": 0.99,
-   "rc": 96,
-   "fee": 3.99,
+   "rv": 0.991,
+   "rc": 97,
+   "fee": 4.43,
    "dist": "2.5km",
    "tags": [
     "Pizza"
    ],
    "group": "Pizza / italiano",
    "exotic": false,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795950900000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "il-gusto-donostia-san-sebastian",
    "promo": null,
-   "n": 32
+   "n": 29
+  },
+  {
+   "name": "La Pollería de Bera Bera",
+   "rating": "99%",
+   "rv": 0.991,
+   "rc": 22,
+   "fee": 2.5,
+   "dist": "1.1km",
+   "tags": [
+    "Pollo"
+   ],
+   "group": "Pollo",
+   "exotic": false,
+   "status": "CLOSED",
+   "when": "Cerrado hasta las 19:15",
+   "next": 1795976100000,
+   "slug": "la-polleria-de-bera-bera-donostia-san-sebastian",
+   "promo": null,
+   "n": 30
   },
   {
    "name": "Sushidonosti",
@@ -664,10 +623,10 @@
    "exotic": true,
    "status": "CLOSED",
    "when": "",
-   "next": 1795952400000,
+   "next": 1795975200000,
    "promo": null,
    "slug": "je-sushidonostierrotaburu",
-   "n": 33
+   "n": 31
   },
   {
    "name": "GP Pizzas And Burgers",
@@ -687,10 +646,10 @@
    "exotic": false,
    "status": "CLOSED",
    "when": "",
-   "next": 1795953600000,
+   "next": 1795977000000,
    "promo": null,
    "slug": "je-gp-pizzas-and-burgers-hernani",
-   "n": 34
+   "n": 32
   },
   {
    "name": "Pizzería Diavolina",
@@ -713,14 +672,14 @@
    "next": 1795975200000,
    "promo": null,
    "slug": "je-pizzeria-diavolina-hernani",
-   "n": 35
+   "n": 33
   },
   {
    "name": "Buga Ramen",
    "rating": "98%",
    "rv": 0.989,
-   "rc": 291,
-   "fee": 4.49,
+   "rc": 292,
+   "fee": 5.08,
    "dist": "3.2km",
    "tags": [
     "Asiática",
@@ -730,37 +689,18 @@
    "group": "Japonés / sushi / ramen",
    "exotic": true,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
+   "when": "Programar para: 20:00",
+   "next": 1795978800000,
    "slug": "buga-ramen-san-sebastian",
    "promo": null,
-   "n": 36
-  },
-  {
-   "name": "La Pollería de Bera Bera",
-   "rating": "98%",
-   "rv": 0.989,
-   "rc": 21,
-   "fee": 2.5,
-   "dist": "1.1km",
-   "tags": [
-    "Pollo"
-   ],
-   "group": "Pollo",
-   "exotic": false,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795951800000,
-   "slug": "la-polleria-de-bera-bera-donostia-san-sebastian",
-   "promo": null,
-   "n": 37
+   "n": 34
   },
   {
    "name": "Zen Fusión",
    "rating": "98%",
    "rv": 0.988,
-   "rc": 75,
-   "fee": 3.99,
+   "rc": 74,
+   "fee": 4.58,
    "dist": "2.8km",
    "tags": [
     "Asiática",
@@ -769,18 +709,18 @@
    "group": "Japonés / sushi / ramen",
    "exotic": true,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
+   "when": "Programar para: 19:30",
+   "next": 1795977000000,
    "slug": "zen-fusion-san-sebastian",
    "promo": null,
-   "n": 38
+   "n": 35
   },
   {
    "name": "Restaurante Chino Feng Jing",
    "rating": "98%",
    "rv": 0.987,
-   "rc": 225,
-   "fee": 3.99,
+   "rc": 223,
+   "fee": 4.43,
    "dist": "2.6km",
    "tags": [
     "Asiática",
@@ -789,58 +729,38 @@
    ],
    "group": "Tailandés / chino",
    "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795948200000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "restaurante-chino-feng-jing-donostia-san-sebastian",
    "promo": null,
-   "n": 39
+   "n": 36
   },
   {
    "name": "Amara Kebab Factory",
    "rating": "98%",
-   "rv": 0.984,
-   "rc": 54,
-   "fee": 3.99,
+   "rv": 0.986,
+   "rc": 55,
+   "fee": 4.43,
    "dist": "2.4km",
    "tags": [
     "Árabe"
    ],
    "group": "Turco / árabe",
    "exotic": true,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795950000000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "amara-kebab-factory-san-sebastian",
    "promo": null,
-   "n": 40
-  },
-  {
-   "name": "Sushi Hikari",
-   "rating": "98%",
-   "rv": 0.983,
-   "rc": 85,
-   "fee": 4.99,
-   "dist": "3.6km",
-   "tags": [
-    "Asiática",
-    "Japonesa"
-   ],
-   "group": "Japonés / sushi / ramen",
-   "exotic": true,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795950000000,
-   "slug": "ramen-hikari-san-sebastian",
-   "promo": "2x1 en algunos productos",
-   "n": 41
+   "n": 37
   },
   {
    "name": "TEIKIT Sushi & Pokes",
    "rating": "98%",
-   "rv": 0.983,
-   "rc": 485,
-   "fee": 4.99,
+   "rv": 0.984,
+   "rc": 487,
+   "fee": 5.58,
    "dist": "3.9km",
    "tags": [
     "Japonesa",
@@ -848,57 +768,18 @@
    ],
    "group": "Japonés / sushi / ramen",
    "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795951800000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "teikit-sushi-and-pokes-donostia-san-sebastian",
    "promo": "-20% en algunos productos",
-   "n": 42
-  },
-  {
-   "name": "Bar Cervecería Pepe",
-   "rating": "98%",
-   "rv": 0.982,
-   "rc": 47,
-   "fee": 3.49,
-   "dist": "2km",
-   "tags": [
-    "Mediterránea"
-   ],
-   "group": "Mediterráneo / español",
-   "exotic": false,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795946400000,
-   "slug": "bar-cerveceria-pepe-san-sebastian",
-   "promo": null,
-   "n": 43
-  },
-  {
-   "name": "Goxo Poke",
-   "rating": "98%",
-   "rv": 0.982,
-   "rc": 217,
-   "fee": 2.99,
-   "dist": "1.5km",
-   "tags": [
-    "Saludable",
-    "Poke"
-   ],
-   "group": "Poke",
-   "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795951800000,
-   "slug": "goxo-poke-eas",
-   "promo": null,
-   "n": 44
+   "n": 38
   },
   {
    "name": "Lío (DELÍOVERY)",
    "rating": "98%",
-   "rv": 0.982,
-   "rc": 233,
+   "rv": 0.983,
+   "rc": 232,
    "fee": 2.5,
    "dist": "2.1km",
    "tags": [
@@ -909,18 +790,57 @@
    "group": "Hamburguesas",
    "exotic": false,
    "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795951800000,
+   "when": "Cerrado hasta las 19:15",
+   "next": 1795976100000,
    "slug": "lio-delivery-donostia-san-sebastian",
    "promo": null,
-   "n": 45
+   "n": 39
+  },
+  {
+   "name": "Sushi Hikari",
+   "rating": "98%",
+   "rv": 0.983,
+   "rc": 83,
+   "fee": 5.58,
+   "dist": "3.6km",
+   "tags": [
+    "Asiática",
+    "Japonesa"
+   ],
+   "group": "Japonés / sushi / ramen",
+   "exotic": true,
+   "status": "CLOSED",
+   "when": "Cerrado hasta las 19:30",
+   "next": 1795977000000,
+   "slug": "ramen-hikari-san-sebastian",
+   "promo": "2x1 en algunos productos",
+   "n": 40
+  },
+  {
+   "name": "Bar Cervecería Pepe",
+   "rating": "98%",
+   "rv": 0.982,
+   "rc": 47,
+   "fee": 3.93,
+   "dist": "2km",
+   "tags": [
+    "Mediterránea"
+   ],
+   "group": "Mediterráneo / español",
+   "exotic": false,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
+   "slug": "bar-cerveceria-pepe-san-sebastian",
+   "promo": null,
+   "n": 41
   },
   {
    "name": "Bottega Di Filippo",
    "rating": "98%",
-   "rv": 0.981,
-   "rc": 52,
-   "fee": 4.49,
+   "rv": 0.982,
+   "rc": 53,
+   "fee": 5.08,
    "dist": "3km",
    "tags": [
     "Pizza"
@@ -928,18 +848,58 @@
    "group": "Pizza / italiano",
    "exotic": false,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795953600000,
+   "when": "Programar para: 19:00",
+   "next": 1795975200000,
    "slug": "bottega-di-filippo-donostia-san-sebastian",
    "promo": "-20% en algunos productos",
-   "n": 46
+   "n": 42
+  },
+  {
+   "name": "Goxo Poke",
+   "rating": "98%",
+   "rv": 0.982,
+   "rc": 217,
+   "fee": 3.31,
+   "dist": "1.5km",
+   "tags": [
+    "Saludable",
+    "Poke"
+   ],
+   "group": "Poke",
+   "exotic": true,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
+   "slug": "goxo-poke-eas",
+   "promo": null,
+   "n": 43
+  },
+  {
+   "name": "Baan Thai Streetfood",
+   "rating": "98%",
+   "rv": 0.981,
+   "rc": 138,
+   "fee": 4.58,
+   "dist": "2.7km",
+   "tags": [
+    "Asiática",
+    "Tailandesa"
+   ],
+   "group": "Tailandés / chino",
+   "exotic": true,
+   "status": "CLOSED",
+   "when": "Cerrado hasta las 19:00",
+   "next": 1795975200000,
+   "slug": "baan-thai-streetfood-espana",
+   "promo": null,
+   "n": 44
   },
   {
    "name": "El Paso",
    "rating": "98%",
    "rv": 0.98,
-   "rc": 150,
-   "fee": 3.99,
+   "rc": 146,
+   "fee": 4.43,
    "dist": "2.6km",
    "tags": [
     "Árabe",
@@ -952,7 +912,7 @@
    "next": null,
    "slug": "el-paso-donostia-san-sebastian",
    "promo": null,
-   "n": 47
+   "n": 45
   },
   {
    "name": "Trattoria La Mila",
@@ -971,10 +931,10 @@
    "exotic": false,
    "status": "CLOSED",
    "when": "",
-   "next": 1795953600000,
+   "next": 1795977000000,
    "promo": null,
    "slug": "je-trattoria-la-mila-20008",
-   "n": 48
+   "n": 46
   },
   {
    "name": "Café La Habana",
@@ -993,11 +953,11 @@
    "group": "Hamburguesas",
    "exotic": false,
    "status": "CLOSED",
-   "when": "Sin reparto en el último barrido",
-   "next": null,
+   "when": "",
+   "next": 1796038200000,
    "promo": null,
    "slug": "je-cafe-la-habana-donostiasan-sebastian",
-   "n": 49
+   "n": 47
   },
   {
    "name": "Bideluze",
@@ -1016,38 +976,18 @@
    "group": "Hamburguesas",
    "exotic": false,
    "status": "CLOSED",
-   "when": "Sin reparto en el último barrido",
-   "next": null,
+   "when": "",
+   "next": 1796038200000,
    "promo": null,
    "slug": "je-bideluze-donostiasan-sebastian",
-   "n": 50
-  },
-  {
-   "name": "Baan Thai Streetfood",
-   "rating": "97%",
-   "rv": 0.979,
-   "rc": 134,
-   "fee": 3.99,
-   "dist": "2.7km",
-   "tags": [
-    "Asiática",
-    "Tailandesa"
-   ],
-   "group": "Tailandés / chino",
-   "exotic": true,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795951800000,
-   "slug": "baan-thai-streetfood-espana",
-   "promo": null,
-   "n": 51
+   "n": 48
   },
   {
    "name": "IZAKAYA RAMEN",
    "rating": "97%",
-   "rv": 0.978,
-   "rc": 68,
-   "fee": 2.99,
+   "rv": 0.979,
+   "rc": 70,
+   "fee": 3.36,
    "dist": "1.8km",
    "tags": [
     "Asiática"
@@ -1059,14 +999,14 @@
    "next": null,
    "slug": "izakaya-ramen-donostia-san-sebastian",
    "promo": null,
-   "n": 52
+   "n": 49
   },
   {
    "name": "Bar Restaurante Gibelurdin",
    "rating": "97%",
    "rv": 0.977,
    "rc": 34,
-   "fee": 3.49,
+   "fee": 3.93,
    "dist": "2.2km",
    "tags": [
     "Internacional",
@@ -1074,19 +1014,19 @@
    ],
    "group": "Latino / venezolano",
    "exotic": true,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795951800000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "bar-restaurante-gibelurdin-san-sebastian",
    "promo": null,
-   "n": 53
+   "n": 50
   },
   {
    "name": "Qasim's Kebab",
    "rating": "97%",
    "rv": 0.977,
-   "rc": 140,
-   "fee": 3.99,
+   "rc": 141,
+   "fee": 4.43,
    "dist": "2.6km",
    "tags": [
     "Árabe"
@@ -1098,14 +1038,35 @@
    "next": null,
    "slug": "qasim-s-kebab",
    "promo": null,
-   "n": 54
+   "n": 51
+  },
+  {
+   "name": "La Porteña",
+   "rating": "97%",
+   "rv": 0.976,
+   "rc": 138,
+   "fee": 5.08,
+   "dist": "3km",
+   "tags": [
+    "Hamburguesas",
+    "Latina",
+    "Milanesa"
+   ],
+   "group": "Latino / venezolano",
+   "exotic": true,
+   "status": "SCHEDULABLE",
+   "when": "Programar para: Martes",
+   "next": 1796151600000,
+   "slug": "la-portena-san-sebastian",
+   "promo": null,
+   "n": 52
   },
   {
    "name": "Ñam Restaurante",
    "rating": "97%",
-   "rv": 0.976,
-   "rc": 40,
-   "fee": 2.49,
+   "rv": 0.975,
+   "rc": 39,
+   "fee": 2.81,
    "dist": "1.4km",
    "tags": [
     "Americana",
@@ -1115,39 +1076,18 @@
    "group": "Hamburguesas",
    "exotic": false,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
+   "when": "Programar para: 19:00",
+   "next": 1795975200000,
    "slug": "nam-san-sebastian-11",
    "promo": null,
-   "n": 55
-  },
-  {
-   "name": "La Porteña",
-   "rating": "97%",
-   "rv": 0.975,
-   "rc": 139,
-   "fee": 4.49,
-   "dist": "3km",
-   "tags": [
-    "Hamburguesas",
-    "Latina",
-    "Milanesa"
-   ],
-   "group": "Latino / venezolano",
-   "exotic": true,
-   "status": "OPEN",
-   "when": "",
-   "next": null,
-   "slug": "la-portena-san-sebastian",
-   "promo": null,
-   "n": 56
+   "n": 53
   },
   {
    "name": "Amona",
    "rating": "97%",
-   "rv": 0.972,
-   "rc": 183,
-   "fee": 4.99,
+   "rv": 0.974,
+   "rc": 185,
+   "fee": 5.58,
    "dist": "6.6km",
    "tags": [
     "Mediterránea"
@@ -1156,17 +1096,17 @@
    "exotic": false,
    "status": "CLOSED",
    "when": "Cerrado hasta mañana",
-   "next": 1795942800000,
+   "next": 1796029200000,
    "slug": "amona-san-sebastian",
    "promo": "-20% en algunos productos",
-   "n": 57
+   "n": 54
   },
   {
    "name": "Weitao matia",
    "rating": "97%",
-   "rv": 0.971,
-   "rc": 170,
-   "fee": 2.99,
+   "rv": 0.973,
+   "rc": 171,
+   "fee": 3.36,
    "dist": "1.8km",
    "tags": [
     "Asiática"
@@ -1178,31 +1118,31 @@
    "next": null,
    "slug": "weitao-matia-donostia-san-sebastian",
    "promo": null,
-   "n": 58
+   "n": 55
   },
   {
    "name": "Taquería Doña Chepina",
    "rating": "97%",
-   "rv": 0.97,
-   "rc": 71,
-   "fee": 3.99,
+   "rv": 0.972,
+   "rc": 72,
+   "fee": 4.43,
    "dist": "2.7km",
    "tags": [
     "Mexicana"
    ],
    "group": "Mexicano",
    "exotic": true,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795953600000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "taqueria-dona-chepina-donostia-san-sebastian",
    "promo": null,
-   "n": 59
+   "n": 56
   },
   {
    "name": "TGB - The Good Burger",
    "rating": "97%",
-   "rv": 0.97,
+   "rv": 0.971,
    "rc": 160,
    "fee": 2.49,
    "dist": "1.3km",
@@ -1211,12 +1151,12 @@
    ],
    "group": "Hamburguesas",
    "exotic": false,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "tgb-the-good-burger-10",
    "promo": null,
-   "n": 60
+   "n": 57
   },
   {
    "name": "Nuevo Kebab Azkuene",
@@ -1236,36 +1176,36 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": 1795971600000,
    "promo": null,
    "slug": "je-nuevo-kebab-azkuene-pasaia",
-   "n": 61
+   "n": 58
   },
   {
    "name": "Ricky Pollo",
    "rating": "96%",
-   "rv": 0.967,
-   "rc": 117,
-   "fee": 3.99,
+   "rv": 0.968,
+   "rc": 115,
+   "fee": 4.58,
    "dist": "2.7km",
    "tags": [
     "Pollo"
    ],
    "group": "Pollo",
    "exotic": false,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "ricky-pollo-san-sebastian",
    "promo": null,
-   "n": 62
+   "n": 59
   },
   {
    "name": "Kenji Sushi Bar",
    "rating": "96%",
-   "rv": 0.966,
-   "rc": 167,
-   "fee": 4.49,
+   "rv": 0.967,
+   "rc": 165,
+   "fee": 5.08,
    "dist": "2.9km",
    "tags": [
     "Japonesa",
@@ -1274,76 +1214,18 @@
    ],
    "group": "Japonés / sushi / ramen",
    "exotic": true,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795946400000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "kenji-san-sebastian",
    "promo": null,
-   "n": 63
-  },
-  {
-   "name": "La Mila Milanesa",
-   "rating": "96%",
-   "rv": 0.966,
-   "rc": 11,
-   "fee": 2.99,
-   "dist": "1.8km",
-   "tags": [
-    "Pollo"
-   ],
-   "group": "Pollo",
-   "exotic": false,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795953600000,
-   "slug": "la-mila-milanesa-san-sebastian-san-sebastian",
-   "promo": null,
-   "n": 64
-  },
-  {
-   "name": "OTK Doner Kebab",
-   "rating": "96%",
-   "rv": 0.965,
-   "rc": 14,
-   "fee": 2.99,
-   "dist": "1.7km",
-   "tags": [
-    "Árabe"
-   ],
-   "group": "Turco / árabe",
-   "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
-   "slug": "otk-kebab",
-   "promo": null,
-   "n": 65
-  },
-  {
-   "name": "Sushi Fuji",
-   "rating": "96%",
-   "rv": 0.964,
-   "rc": 28,
-   "fee": 3.99,
-   "dist": "2.5km",
-   "tags": [
-    "Japonesa",
-    "Sushi"
-   ],
-   "group": "Japonés / sushi / ramen",
-   "exotic": true,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795950000000,
-   "slug": "sushi-fuji-san-sebastian",
-   "promo": null,
-   "n": 66
+   "n": 60
   },
   {
    "name": "Tandoori Mashala Indian Restaurant",
    "rating": "96%",
-   "rv": 0.963,
-   "rc": 20,
+   "rv": 0.967,
+   "rc": 21,
    "fee": 2.0,
    "dist": "1.9km",
    "tags": [
@@ -1356,33 +1238,72 @@
    "next": null,
    "slug": "tandoori-mashala-indian-restaurant-donostia-san-sebastian",
    "promo": null,
-   "n": 67
+   "n": 61
   },
   {
-   "name": "Kuili Korean BBQ",
+   "name": "La Mila Milanesa",
    "rating": "96%",
-   "rv": 0.962,
-   "rc": 10,
-   "fee": 4.99,
-   "dist": "3.6km",
+   "rv": 0.966,
+   "rc": 11,
+   "fee": 3.36,
+   "dist": "1.8km",
    "tags": [
-    "Sushi"
+    "Pollo"
    ],
-   "group": "Japonés / sushi / ramen",
+   "group": "Pollo",
+   "exotic": false,
+   "status": "SCHEDULABLE",
+   "when": "Programar para: 19:00",
+   "next": 1795975200000,
+   "slug": "la-mila-milanesa-san-sebastian-san-sebastian",
+   "promo": null,
+   "n": 62
+  },
+  {
+   "name": "OTK Doner Kebab",
+   "rating": "96%",
+   "rv": 0.965,
+   "rc": 14,
+   "fee": 3.36,
+   "dist": "1.7km",
+   "tags": [
+    "Árabe"
+   ],
+   "group": "Turco / árabe",
    "exotic": true,
    "status": "OPEN",
    "when": "",
    "next": null,
-   "slug": "kuili-korean-bbq-eas",
+   "slug": "otk-kebab",
    "promo": null,
-   "n": 68
+   "n": 63
+  },
+  {
+   "name": "Sushi Fuji",
+   "rating": "96%",
+   "rv": 0.964,
+   "rc": 27,
+   "fee": 4.43,
+   "dist": "2.5km",
+   "tags": [
+    "Japonesa",
+    "Sushi"
+   ],
+   "group": "Japonés / sushi / ramen",
+   "exotic": true,
+   "status": "CLOSED",
+   "when": "Cerrado hasta las 19:00",
+   "next": 1795975200000,
+   "slug": "sushi-fuji-san-sebastian",
+   "promo": null,
+   "n": 64
   },
   {
    "name": "Kebab Factory",
    "rating": "96%",
-   "rv": 0.961,
+   "rv": 0.962,
    "rc": 113,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3.3km",
    "tags": [
     "Árabe"
@@ -1394,7 +1315,67 @@
    "next": null,
    "slug": "kebab-factory",
    "promo": null,
-   "n": 69
+   "n": 65
+  },
+  {
+   "name": "Kuili Korean BBQ",
+   "rating": "96%",
+   "rv": 0.962,
+   "rc": 10,
+   "fee": 5.58,
+   "dist": "3.6km",
+   "tags": [
+    "Sushi"
+   ],
+   "group": "Japonés / sushi / ramen",
+   "exotic": true,
+   "status": "SCHEDULABLE",
+   "when": "Programar para: Martes",
+   "next": 1796124600000,
+   "slug": "kuili-korean-bbq-eas",
+   "promo": null,
+   "n": 66
+  },
+  {
+   "name": "NAP - Neapolitan Authentic Pizza",
+   "rating": "96%",
+   "rv": 0.962,
+   "rc": 130,
+   "fee": 5.08,
+   "dist": "3km",
+   "tags": [
+    "Italiana",
+    "Pizza"
+   ],
+   "group": "Pizza / italiano",
+   "exotic": false,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
+   "slug": "nap-donosti-san-sebastian",
+   "promo": null,
+   "n": 67
+  },
+  {
+   "name": "Nalu Poké",
+   "rating": "96%",
+   "rv": 0.96,
+   "rc": 108,
+   "fee": 5.08,
+   "dist": "3.1km",
+   "tags": [
+    "Saludable",
+    "Poke",
+    "Vegetariana"
+   ],
+   "group": "Poke",
+   "exotic": true,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
+   "slug": "nalu-poke-san-sebastian",
+   "promo": null,
+   "n": 68
   },
   {
    "name": "Qasim Doner Kebab",
@@ -1414,10 +1395,10 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795954500000,
+   "next": 1795971600000,
    "promo": "20% en artículos seleccionados",
    "slug": "je-qasimdonerkebabdonostia1",
-   "n": 70
+   "n": 69
   },
   {
    "name": "Ohara",
@@ -1437,10 +1418,10 @@
    "exotic": true,
    "status": "CLOSED",
    "when": "",
-   "next": 1795951800000,
+   "next": 1795973400000,
    "promo": null,
    "slug": "je-ohara-lasarte-oria",
-   "n": 71
+   "n": 70
   },
   {
    "name": "Kocina Kanalla",
@@ -1460,58 +1441,58 @@
    "exotic": false,
    "status": "CLOSED",
    "when": "",
-   "next": 1795953600000,
+   "next": 1795976700000,
    "promo": null,
    "slug": "je-kocina-kanalla-donostia--san-sebastian",
+   "n": 71
+  },
+  {
+   "name": "Sibuya",
+   "rating": "95%",
+   "rv": 0.957,
+   "rc": 166,
+   "fee": 5.08,
+   "dist": "3.3km",
+   "tags": [
+    "Asiática",
+    "Japonesa",
+    "Sushi"
+   ],
+   "group": "Japonés / sushi / ramen",
+   "exotic": true,
+   "status": "SCHEDULABLE",
+   "when": "Programar para: 20:00",
+   "next": 1795978800000,
+   "slug": "sibuya-san-sebastian",
+   "promo": "-20% en algunos productos",
    "n": 72
   },
   {
-   "name": "Nalu Poké",
+   "name": "Taquería Kursaal",
    "rating": "95%",
-   "rv": 0.958,
-   "rc": 108,
-   "fee": 4.49,
-   "dist": "3.1km",
+   "rv": 0.957,
+   "rc": 65,
+   "fee": 5.58,
+   "dist": "3.6km",
    "tags": [
-    "Saludable",
-    "Poke",
-    "Vegetariana"
+    "Mexicana",
+    "Alta Cocina"
    ],
-   "group": "Poke",
+   "group": "Mexicano",
    "exotic": true,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
-   "slug": "nalu-poke-san-sebastian",
+   "when": "Programar para: 19:00",
+   "next": 1795975200000,
+   "slug": "taqueria-kursaal-san-sebastian",
    "promo": null,
    "n": 73
-  },
-  {
-   "name": "NAP - Neapolitan Authentic Pizza",
-   "rating": "95%",
-   "rv": 0.958,
-   "rc": 128,
-   "fee": 4.49,
-   "dist": "3km",
-   "tags": [
-    "Italiana",
-    "Pizza"
-   ],
-   "group": "Pizza / italiano",
-   "exotic": false,
-   "status": "OPEN",
-   "when": "",
-   "next": null,
-   "slug": "nap-donosti-san-sebastian",
-   "promo": null,
-   "n": 74
   },
   {
    "name": "Honkaku 1",
    "rating": "95%",
    "rv": 0.956,
    "rc": 93,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3.3km",
    "tags": [
     "Asiática"
@@ -1523,28 +1504,7 @@
    "next": null,
    "slug": "honkaku-1-san-sebastian",
    "promo": null,
-   "n": 75
-  },
-  {
-   "name": "Sibuya",
-   "rating": "95%",
-   "rv": 0.955,
-   "rc": 169,
-   "fee": 4.49,
-   "dist": "3.3km",
-   "tags": [
-    "Asiática",
-    "Japonesa",
-    "Sushi"
-   ],
-   "group": "Japonés / sushi / ramen",
-   "exotic": true,
-   "status": "OPEN",
-   "when": "",
-   "next": null,
-   "slug": "sibuya-san-sebastian",
-   "promo": "-20% en algunos productos",
-   "n": 76
+   "n": 74
   },
   {
    "name": "Kebab Hernani",
@@ -1564,10 +1524,33 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": 1796036400000,
    "promo": null,
    "slug": "je-kebab_hernani_",
-   "n": 77
+   "n": 75
+  },
+  {
+   "name": "Bollywood Indian Restaurant",
+   "src": "je",
+   "url": "https://www.just-eat.es/restaurants-bollywood-indian-restaurant-donostia/menu",
+   "rating": "4,5★",
+   "rv": 0.95,
+   "rc": 11,
+   "fee": 2.99,
+   "min": 26,
+   "dist": "3.8km",
+   "tags": [
+    "India",
+    "Mediterránea"
+   ],
+   "group": "Indio",
+   "exotic": true,
+   "status": "OPEN",
+   "when": "",
+   "next": 1795975200000,
+   "promo": null,
+   "slug": "je-bollywood-indian-restaurant-donostia",
+   "n": 76
   },
   {
    "name": "El Mejicano",
@@ -1587,40 +1570,37 @@
    "exotic": true,
    "status": "CLOSED",
    "when": "",
-   "next": 1795951800000,
+   "next": 1795973400000,
    "promo": null,
    "slug": "je-el-mejicano-lasarte-oria",
-   "n": 78
+   "n": 77
   },
   {
-   "name": "Bollywood Indian Restaurant",
-   "src": "je",
-   "url": "https://www.just-eat.es/restaurants-bollywood-indian-restaurant-donostia/menu",
-   "rating": "4,5★",
-   "rv": 0.95,
-   "rc": 11,
-   "fee": 2.99,
-   "min": 26,
-   "dist": "3.8km",
+   "name": "Gibelurdin 2 Loiola",
+   "rating": "94%",
+   "rv": 0.949,
+   "rc": 41,
+   "fee": 5.58,
+   "dist": "3.6km",
    "tags": [
-    "India",
-    "Mediterránea"
+    "Internacional",
+    "Latina"
    ],
-   "group": "Indio",
+   "group": "Latino / venezolano",
    "exotic": true,
-   "status": "CLOSED",
+   "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": null,
+   "slug": "gibelurdin-2-loiola-donostia-san-sebastian",
    "promo": null,
-   "slug": "je-bollywood-indian-restaurant-donostia",
-   "n": 79
+   "n": 78
   },
   {
    "name": "Kafe Taberna Aspaldiko",
    "rating": "94%",
    "rv": 0.949,
-   "rc": 54,
-   "fee": 2.99,
+   "rc": 53,
+   "fee": 3.31,
    "dist": "1.6km",
    "tags": [
     "Comida local",
@@ -1630,18 +1610,18 @@
    "group": "Mediterráneo / español",
    "exotic": false,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795946400000,
+   "when": "Programar para: 19:00",
+   "next": 1795975200000,
    "slug": "kafe-taberna-aspaldiko-san-sebastian",
    "promo": null,
-   "n": 80
+   "n": 79
   },
   {
    "name": "Turkish Kebab Factory",
    "rating": "94%",
    "rv": 0.946,
    "rc": 52,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "2.9km",
    "tags": [
     "Árabe"
@@ -1653,34 +1633,14 @@
    "next": null,
    "slug": "turkish-kebab-factory-donostia",
    "promo": null,
-   "n": 81
-  },
-  {
-   "name": "Gibelurdin 2 Loiola",
-   "rating": "94%",
-   "rv": 0.945,
-   "rc": 42,
-   "fee": 4.99,
-   "dist": "3.6km",
-   "tags": [
-    "Internacional",
-    "Latina"
-   ],
-   "group": "Latino / venezolano",
-   "exotic": true,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795946400000,
-   "slug": "gibelurdin-2-loiola-donostia-san-sebastian",
-   "promo": null,
-   "n": 82
+   "n": 80
   },
   {
    "name": "Zuka",
    "rating": "94%",
-   "rv": 0.943,
-   "rc": 189,
-   "fee": 4.49,
+   "rv": 0.945,
+   "rc": 188,
+   "fee": 5.08,
    "dist": "2.9km",
    "tags": [
     "Americana",
@@ -1689,28 +1649,68 @@
    "group": "Hamburguesas",
    "exotic": false,
    "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795951800000,
+   "when": "Cerrado hasta las 19:00",
+   "next": 1795975200000,
    "slug": "zuka-san-sebastian",
    "promo": null,
-   "n": 83
+   "n": 81
   },
   {
    "name": "El Quijote",
    "rating": "94%",
    "rv": 0.941,
    "rc": 17,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3km",
    "tags": [
     "Grill"
    ],
    "group": "Alta cocina / grill",
    "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795946400000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "el-quijote-donostia-san-sebastian",
+   "promo": null,
+   "n": 82
+  },
+  {
+   "name": "Señorito",
+   "rating": "94%",
+   "rv": 0.941,
+   "rc": 103,
+   "fee": 4.43,
+   "dist": "2.6km",
+   "tags": [
+    "Hamburguesas",
+    "Pollo"
+   ],
+   "group": "Hamburguesas",
+   "exotic": false,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
+   "slug": "senorito-donostia-san-sebastian",
+   "promo": null,
+   "n": 83
+  },
+  {
+   "name": "VICIO",
+   "rating": "94%",
+   "rv": 0.94,
+   "rc": 503,
+   "fee": 5.58,
+   "dist": "5.2km",
+   "tags": [
+    "Americana",
+    "Hamburguesas"
+   ],
+   "group": "Hamburguesas",
+   "exotic": false,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
+   "slug": "vicio-donostia",
    "promo": null,
    "n": 84
   },
@@ -1732,7 +1732,7 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795951800000,
+   "next": 1795975200000,
    "promo": null,
    "slug": "je-tajmahalriodeba",
    "n": 85
@@ -1743,7 +1743,7 @@
    "url": "https://www.just-eat.es/restaurants-ghost-lasarte-oria/menu",
    "rating": "4,4★",
    "rv": 0.94,
-   "rc": 52,
+   "rc": 53,
    "fee": 2.5,
    "min": 20,
    "dist": "2.1km",
@@ -1755,7 +1755,7 @@
    "exotic": false,
    "status": "CLOSED",
    "when": "",
-   "next": 1795951800000,
+   "next": 1795973400000,
    "promo": null,
    "slug": "je-ghost-lasarte-oria",
    "n": 86
@@ -1783,51 +1783,11 @@
    "n": 87
   },
   {
-   "name": "Señorito",
-   "rating": "93%",
-   "rv": 0.938,
-   "rc": 103,
-   "fee": 3.99,
-   "dist": "2.6km",
-   "tags": [
-    "Hamburguesas",
-    "Pollo"
-   ],
-   "group": "Hamburguesas",
-   "exotic": false,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795946400000,
-   "slug": "senorito-donostia-san-sebastian",
-   "promo": null,
-   "n": 88
-  },
-  {
-   "name": "VICIO",
-   "rating": "93%",
-   "rv": 0.938,
-   "rc": 499,
-   "fee": 4.99,
-   "dist": "5.2km",
-   "tags": [
-    "Americana",
-    "Hamburguesas"
-   ],
-   "group": "Hamburguesas",
-   "exotic": false,
-   "status": "OPEN",
-   "when": "",
-   "next": null,
-   "slug": "vicio-donostia",
-   "promo": null,
-   "n": 89
-  },
-  {
    "name": "Il Doppio",
    "rating": "93%",
    "rv": 0.937,
    "rc": 27,
-   "fee": 2.49,
+   "fee": 2.81,
    "dist": "1.5km",
    "tags": [
     "Pizza"
@@ -1835,10 +1795,48 @@
    "group": "Pizza / italiano",
    "exotic": false,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795953600000,
+   "when": "Programar para: 19:00",
+   "next": 1795975200000,
    "slug": "il-doppio-san-sebastian",
    "promo": null,
+   "n": 88
+  },
+  {
+   "name": "Pizzería La Mina",
+   "rating": "93%",
+   "rv": 0.937,
+   "rc": 205,
+   "fee": 5.08,
+   "dist": "3km",
+   "tags": [
+    "Pizza"
+   ],
+   "group": "Pizza / italiano",
+   "exotic": false,
+   "status": "SCHEDULABLE",
+   "when": "Programar para: 20:00",
+   "next": 1795978800000,
+   "slug": "pizzeria-la-mina-san-sebastian",
+   "promo": null,
+   "n": 89
+  },
+  {
+   "name": "El Arepazo",
+   "rating": "93%",
+   "rv": 0.936,
+   "rc": 258,
+   "fee": 5.08,
+   "dist": "3km",
+   "tags": [
+    "Venezolana"
+   ],
+   "group": "Latino / venezolano",
+   "exotic": true,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
+   "slug": "el-arepazo-eas",
+   "promo": "2x1 en algunos productos",
    "n": 90
   },
   {
@@ -1846,7 +1844,7 @@
    "rating": "93%",
    "rv": 0.935,
    "rc": 10,
-   "fee": 2.49,
+   "fee": 2.81,
    "dist": "1.5km",
    "tags": [
     "Americana",
@@ -1855,37 +1853,18 @@
    "group": "Hamburguesas",
    "exotic": false,
    "status": "CLOSED",
-   "when": "Cerrado hasta el Lunes",
+   "when": "Cerrado hasta mañana",
    "next": 1796039100000,
    "slug": "bar-mogambo-san-sebastian",
    "promo": null,
    "n": 91
   },
   {
-   "name": "Pizzería La Mina",
-   "rating": "93%",
-   "rv": 0.934,
-   "rc": 205,
-   "fee": 4.49,
-   "dist": "3km",
-   "tags": [
-    "Pizza"
-   ],
-   "group": "Pizza / italiano",
-   "exotic": false,
-   "status": "OPEN",
-   "when": "",
-   "next": null,
-   "slug": "pizzeria-la-mina-san-sebastian",
-   "promo": null,
-   "n": 92
-  },
-  {
    "name": "MONO",
    "rating": "93%",
    "rv": 0.932,
-   "rc": 80,
-   "fee": 3.99,
+   "rc": 79,
+   "fee": 4.43,
    "dist": "2.6km",
    "tags": [
     "Americana",
@@ -1898,26 +1877,30 @@
    "next": null,
    "slug": "mono-donostia-san-sebastian",
    "promo": "-20% en algunos productos",
-   "n": 93
+   "n": 92
   },
   {
-   "name": "El Arepazo",
-   "rating": "93%",
-   "rv": 0.93,
-   "rc": 253,
-   "fee": 4.49,
-   "dist": "3km",
+   "name": "Hani Peri Peri Kebab",
+   "src": "je",
+   "url": "https://www.just-eat.es/restaurants-hani-peri-peri-kebab-lasarte-oria/menu",
+   "rating": "4,3★",
+   "rv": 0.9299999999999999,
+   "rc": 9,
+   "fee": 4,
+   "min": 30,
+   "dist": "2.9km",
    "tags": [
-    "Venezolana"
+    "Kebab",
+    "Turca"
    ],
-   "group": "Latino / venezolano",
+   "group": "Turco / árabe",
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": null,
-   "slug": "el-arepazo-eas",
-   "promo": "2x1 en algunos productos",
-   "n": 94
+   "next": 1796040000000,
+   "promo": "Ahorra un 10% • A partir de 20 €",
+   "slug": "je-hani-peri-peri-kebab-lasarte-oria",
+   "n": 93
   },
   {
    "name": "Tandoori Taste",
@@ -1937,33 +1920,10 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795951800000,
+   "next": 1795973400000,
    "promo": "20% en artículos seleccionados",
    "slug": "je-tandoori-taste-errenteria",
-   "n": 95
-  },
-  {
-   "name": "Hani Peri Peri Kebab",
-   "src": "je",
-   "url": "https://www.just-eat.es/restaurants-hani-peri-peri-kebab-lasarte-oria/menu",
-   "rating": "4,3★",
-   "rv": 0.9299999999999999,
-   "rc": 9,
-   "fee": 4,
-   "min": 30,
-   "dist": "2.9km",
-   "tags": [
-    "Kebab",
-    "Turca"
-   ],
-   "group": "Turco / árabe",
-   "exotic": true,
-   "status": "CLOSED",
-   "when": "",
-   "next": 1795953600000,
-   "promo": "Ahorra un 10% • A partir de 20 €",
-   "slug": "je-hani-peri-peri-kebab-lasarte-oria",
-   "n": 96
+   "n": 94
   },
   {
    "name": "Oriental I",
@@ -1982,18 +1942,38 @@
    "group": "Tailandés / chino",
    "exotic": true,
    "status": "CLOSED",
-   "when": "Sin reparto en el último barrido",
-   "next": null,
+   "when": "",
+   "next": 1795980600000,
    "promo": null,
    "slug": "je-orientalidonostia",
-   "n": 97
+   "n": 95
+  },
+  {
+   "name": "Pizza Berri",
+   "rating": "92%",
+   "rv": 0.927,
+   "rc": 43,
+   "fee": 3.31,
+   "dist": "1.5km",
+   "tags": [
+    "Italiana",
+    "Pizza"
+   ],
+   "group": "Pizza / italiano",
+   "exotic": false,
+   "status": "SCHEDULABLE",
+   "when": "Programar para: 18:00",
+   "next": 1795971600000,
+   "slug": "pizza-berri-donostia-san-sebastian",
+   "promo": null,
+   "n": 96
   },
   {
    "name": "Mandragora",
    "rating": "92%",
-   "rv": 0.924,
-   "rc": 34,
-   "fee": 2.49,
+   "rv": 0.923,
+   "rc": 32,
+   "fee": 2.81,
    "dist": "1.5km",
    "tags": [
     "Hamburguesas",
@@ -2001,12 +1981,12 @@
    ],
    "group": "Hamburguesas",
    "exotic": false,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795946400000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "mandragora-san-sebastian",
    "promo": null,
-   "n": 98
+   "n": 97
   },
   {
    "name": "Amara Turkish Kebab",
@@ -2026,10 +2006,10 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795951800000,
+   "next": 1795975200000,
    "promo": null,
    "slug": "je-chickenandchipseustasioamilibia",
-   "n": 99
+   "n": 98
   },
   {
    "name": "Estrella Roja Donner Kebab Herrera",
@@ -2049,17 +2029,17 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": 1795971600000,
    "promo": "Ahorra un 10% • A partir de 20 €",
    "slug": "je-estrellarojadonostia",
-   "n": 100
+   "n": 99
   },
   {
    "name": "Poke House",
    "rating": "91%",
-   "rv": 0.917,
-   "rc": 265,
-   "fee": 4.99,
+   "rv": 0.918,
+   "rc": 261,
+   "fee": 5.58,
    "dist": "5.1km",
    "tags": [
     "Saludable",
@@ -2067,11 +2047,31 @@
    ],
    "group": "Poke",
    "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "poke-house-san-sebastian",
    "promo": "2x1 en algunos productos",
+   "n": 100
+  },
+  {
+   "name": "La Burguessía",
+   "rating": "91%",
+   "rv": 0.911,
+   "rc": 96,
+   "fee": 3.36,
+   "dist": "1.7km",
+   "tags": [
+    "Hamburguesas",
+    "Internacional"
+   ],
+   "group": "Internacional",
+   "exotic": true,
+   "status": "SCHEDULABLE",
+   "when": "Programar para: 20:00",
+   "next": 1795978800000,
+   "slug": "la-burguessia-san-sebastian",
+   "promo": "-20% en algunos productos",
    "n": 101
   },
   {
@@ -2079,7 +2079,7 @@
    "rating": "91%",
    "rv": 0.911,
    "rc": 40,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3.5km",
    "tags": [
     "Asiática",
@@ -2088,9 +2088,9 @@
    ],
    "group": "Japonés / sushi / ramen",
    "exotic": true,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795950000000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "take-away-donostia-san-sebastian",
    "promo": null,
    "n": 102
@@ -2113,76 +2113,36 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": 1795975200000,
    "promo": null,
    "slug": "je-ikoi-donostiasan-sebastian",
    "n": 103
   },
   {
-   "name": "GOW",
-   "rating": "90%",
-   "rv": 0.905,
-   "rc": 126,
-   "fee": 3.99,
-   "dist": "2.6km",
-   "tags": [
-    "Americana",
-    "Hamburguesas"
-   ],
-   "group": "Hamburguesas",
-   "exotic": false,
-   "status": "OPEN",
-   "when": "",
-   "next": null,
-   "slug": "gow-burgers-donostia-san-sebastian",
-   "promo": "-30% en algunos productos",
-   "n": 104
-  },
-  {
-   "name": "La Burguessía",
-   "rating": "90%",
-   "rv": 0.902,
-   "rc": 93,
-   "fee": 2.99,
-   "dist": "1.7km",
-   "tags": [
-    "Hamburguesas",
-    "Internacional"
-   ],
-   "group": "Internacional",
-   "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795953600000,
-   "slug": "la-burguessia-san-sebastian",
-   "promo": "-20% en algunos productos",
-   "n": 105
-  },
-  {
    "name": "Las Americas",
-   "rating": "89%",
-   "rv": 0.898,
-   "rc": 61,
-   "fee": 3.99,
+   "rating": "90%",
+   "rv": 0.904,
+   "rc": 59,
+   "fee": 4.58,
    "dist": "2.7km",
    "tags": [
     "Latina"
    ],
    "group": "Latino / venezolano",
    "exotic": true,
-   "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795950000000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "las-americas-san-sebastian",
    "promo": null,
-   "n": 106
+   "n": 104
   },
   {
    "name": "Jaleo Burgers & Pizzas",
    "rating": "89%",
    "rv": 0.896,
-   "rc": 67,
-   "fee": 2.99,
+   "rc": 66,
+   "fee": 3.36,
    "dist": "1.7km",
    "tags": [
     "Americana",
@@ -2191,12 +2151,12 @@
    ],
    "group": "Hamburguesas",
    "exotic": false,
-   "status": "OPEN",
-   "when": "",
-   "next": null,
+   "status": "CLOSED",
+   "when": "Cerrado hasta las 19:30",
+   "next": 1795977000000,
    "slug": "jaleo-donostia-san-sebastian",
    "promo": "-20% en algunos productos",
-   "n": 107
+   "n": 105
   },
   {
    "name": "BAR MOURLAS",
@@ -2216,17 +2176,37 @@
    "exotic": false,
    "status": "CLOSED",
    "when": "",
-   "next": 1795951800000,
+   "next": 1795977000000,
    "promo": null,
    "slug": "je-bar-mourlas-donostia--san-sebastian",
-   "n": 108
+   "n": 106
+  },
+  {
+   "name": "GOW",
+   "rating": "88%",
+   "rv": 0.885,
+   "rc": 125,
+   "fee": 4.43,
+   "dist": "2.6km",
+   "tags": [
+    "Americana",
+    "Hamburguesas"
+   ],
+   "group": "Hamburguesas",
+   "exotic": false,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
+   "slug": "gow-burgers-donostia-san-sebastian",
+   "promo": "-30% en algunos productos",
+   "n": 107
   },
   {
    "name": "Roasters Kebab Y Pizzería",
    "rating": "88%",
-   "rv": 0.884,
-   "rc": 23,
-   "fee": 3.99,
+   "rv": 0.883,
+   "rc": 22,
+   "fee": 4.43,
    "dist": "2.6km",
    "tags": [
     "Árabe",
@@ -2240,7 +2220,7 @@
    "next": null,
    "slug": "roasters-kebab-y-pizzeria-san-sebastian",
    "promo": null,
-   "n": 109
+   "n": 108
   },
   {
    "name": "Restaurante Chino Nuevo Siglo",
@@ -2260,10 +2240,10 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795953600000,
+   "next": 1795977000000,
    "promo": null,
    "slug": "je-restaurantechinonuevosiglo",
-   "n": 110
+   "n": 109
   },
   {
    "name": "NAPOLI PIZZA",
@@ -2283,10 +2263,10 @@
    "exotic": false,
    "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": 1795975200000,
    "promo": null,
    "slug": "je-napoli-pizza-san-sebastian",
-   "n": 111
+   "n": 110
   },
   {
    "name": "Estrella Roja Donner Kebab",
@@ -2306,10 +2286,10 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": 1795975200000,
    "promo": "Ahorra un 25% • A partir de 30 €",
    "slug": "je-estrellarojadonnerkebabriodeba",
-   "n": 112
+   "n": 111
   },
   {
    "name": "Kebab&Pollo Estrella Roja",
@@ -2329,10 +2309,10 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": 1795971600000,
    "promo": "Ahorra un 10% • A partir de 30 €",
    "slug": "je-pollo-estrella-roja-donostiasan-sebastian",
-   "n": 113
+   "n": 112
   },
   {
    "name": "Pizzeria Trintxerpe",
@@ -2352,17 +2332,17 @@
    "exotic": false,
    "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": 1795975200000,
    "promo": null,
    "slug": "je-pizzanapolidonostia",
-   "n": 114
+   "n": 113
   },
   {
    "name": "Bar Ivan",
-   "rating": "85%",
-   "rv": 0.859,
-   "rc": 54,
-   "fee": 3.49,
+   "rating": "86%",
+   "rv": 0.868,
+   "rc": 52,
+   "fee": 3.93,
    "dist": "2.2km",
    "tags": [
     "Internacional",
@@ -2371,12 +2351,52 @@
    ],
    "group": "Mexicano",
    "exotic": true,
-   "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795953600000,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
    "slug": "bar-ivan-san-sebastian",
    "promo": "-10% en todo el menú",
+   "n": 114
+  },
+  {
+   "name": "Suk Lab",
+   "rating": "85%",
+   "rv": 0.858,
+   "rc": 15,
+   "fee": 3.31,
+   "dist": "1.6km",
+   "tags": [
+    "Hamburguesas",
+    "Internacional"
+   ],
+   "group": "Internacional",
+   "exotic": true,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
+   "slug": "suk-lab-san-sebastian",
+   "promo": null,
    "n": 115
+  },
+  {
+   "name": "Istambul Turkish Kebab",
+   "rating": "85%",
+   "rv": 0.854,
+   "rc": 28,
+   "fee": 3.31,
+   "dist": "1.5km",
+   "tags": [
+    "Árabe",
+    "Kebab"
+   ],
+   "group": "Turco / árabe",
+   "exotic": true,
+   "status": "OPEN",
+   "when": "",
+   "next": null,
+   "slug": "istambul-turkish-kebab-san-sebastian",
+   "promo": null,
+   "n": 116
   },
   {
    "name": "Meneo Riberas",
@@ -2396,10 +2416,10 @@
    "exotic": false,
    "status": "OPEN",
    "when": "",
-   "next": 1795953600000,
+   "next": 1795975200000,
    "promo": "60% en artículos seleccionados",
    "slug": "je-meneo-riberas-donostia",
-   "n": 116
+   "n": 117
   },
   {
    "name": "Meneo Hernani",
@@ -2419,29 +2439,9 @@
    "exotic": false,
    "status": "OPEN",
    "when": "",
-   "next": 1795953600000,
+   "next": 1796040000000,
    "promo": "70% en artículos seleccionados",
    "slug": "je-meneo-hernani-hernani",
-   "n": 117
-  },
-  {
-   "name": "Istambul Turkish Kebab",
-   "rating": "82%",
-   "rv": 0.821,
-   "rc": 26,
-   "fee": 2.99,
-   "dist": "1.5km",
-   "tags": [
-    "Árabe",
-    "Kebab"
-   ],
-   "group": "Turco / árabe",
-   "exotic": true,
-   "status": "OPEN",
-   "when": "",
-   "next": null,
-   "slug": "istambul-turkish-kebab-san-sebastian",
-   "promo": null,
    "n": 118
   },
   {
@@ -2449,7 +2449,7 @@
    "rating": "78%",
    "rv": 0.785,
    "rc": 27,
-   "fee": 3.99,
+   "fee": 4.58,
    "dist": "2.7km",
    "tags": [
     "Internacional"
@@ -2457,8 +2457,8 @@
    "group": "Internacional",
    "exotic": true,
    "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795942800000,
+   "when": "Cerrado hasta las 19:00",
+   "next": 1795975200000,
    "slug": "bar-y-restaurante-esmeralda-san-sebastian",
    "promo": null,
    "n": 119
@@ -2471,7 +2471,7 @@
    "rv": 0.7799999999999999,
    "rc": 161,
    "fee": 1.5,
-   "min": 12,
+   "min": 20,
    "dist": "6.9km",
    "tags": [
     "Pizza",
@@ -2481,7 +2481,7 @@
    "exotic": false,
    "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": 1795975200000,
    "promo": null,
    "slug": "je-pizza-napoli-donostiasan-sebastian",
    "n": 120
@@ -2491,7 +2491,7 @@
    "rating": "74%",
    "rv": 0.747,
    "rc": 56,
-   "fee": 3.99,
+   "fee": 4.43,
    "dist": "2.6km",
    "tags": [
     "Pollo"
@@ -2523,7 +2523,7 @@
    "exotic": false,
    "status": "OPEN",
    "when": "",
-   "next": 1795953600000,
+   "next": 1796040000000,
    "promo": "70% en artículos seleccionados",
    "slug": "je-meneo-lasarte-lasarte-oria",
    "n": 122
@@ -2533,7 +2533,7 @@
    "rating": "73%",
    "rv": 0.734,
    "rc": 14,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3.3km",
    "tags": [
     "Japonesa"
@@ -2563,9 +2563,9 @@
    ],
    "group": "Indio",
    "exotic": true,
-   "status": "CLOSED",
+   "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": 1795973400000,
    "promo": null,
    "slug": "je-taste-off-india-renteria",
    "n": 124
@@ -2588,7 +2588,7 @@
    "exotic": false,
    "status": "CLOSED",
    "when": "",
-   "next": 1795953600000,
+   "next": 1795977000000,
    "promo": null,
    "slug": "je-meneo-sanse-3-donostia",
    "n": 125
@@ -2598,7 +2598,7 @@
    "rating": "71%",
    "rv": 0.712,
    "rc": 16,
-   "fee": 3.49,
+   "fee": 3.93,
    "dist": "2.1km",
    "tags": [
     "Española"
@@ -2606,8 +2606,8 @@
    "group": "Mediterráneo / español",
    "exotic": false,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795953600000,
+   "when": "Programar para: 20:30",
+   "next": 1795980600000,
    "slug": "bar-la-fabrica-de-gas-donostia-san-sebastian",
    "promo": null,
    "n": 126
@@ -2630,7 +2630,7 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": 1795971600000,
    "promo": "Ahorra un 15% • A partir de 25 €",
    "slug": "je-estrella-roja-doner-kebab-donostiasan-sebastian",
    "n": 127
@@ -2640,7 +2640,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 3.99,
+   "fee": 4.43,
    "dist": "2.6km",
    "tags": [
     "Pollo",
@@ -2660,7 +2660,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 4.99,
+   "fee": 5.58,
    "dist": "4.9km",
    "tags": [
     "Árabe",
@@ -2680,7 +2680,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 3.99,
+   "fee": 4.58,
    "dist": "2.7km",
    "tags": [
     "Árabe"
@@ -2699,7 +2699,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 3.99,
+   "fee": 4.43,
    "dist": "2.6km",
    "tags": [
     "Mediterránea",
@@ -2720,7 +2720,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 4.99,
+   "fee": 5.58,
    "dist": "3.9km",
    "tags": [
     "Mediterránea",
@@ -2730,7 +2730,7 @@
    "exotic": false,
    "status": "SCHEDULABLE",
    "when": "Programar para: Mañana",
-   "next": 1795951800000,
+   "next": 1796059800000,
    "slug": "bar-jj-janari-jauregia-san-sebastian",
    "promo": "-20% en algunos productos",
    "n": 132
@@ -2760,7 +2760,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3.4km",
    "tags": [
     "Hamburguesas"
@@ -2769,7 +2769,7 @@
    "exotic": false,
    "status": "SCHEDULABLE",
    "when": "Programar para: Mañana",
-   "next": 1795950000000,
+   "next": 1796036400000,
    "slug": "burger-plaza-san-sebastian",
    "promo": null,
    "n": 134
@@ -2779,7 +2779,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3km",
    "tags": [
     "Americana",
@@ -2799,7 +2799,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 2.49,
+   "fee": 2.81,
    "dist": "1.4km",
    "tags": [
     "Hamburguesas",
@@ -2809,8 +2809,8 @@
    "group": "Hamburguesas",
    "exotic": false,
    "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795950900000,
+   "when": "Cerrado hasta el Martes",
+   "next": 1796122800000,
    "slug": "dakara-bocateria-milanesas-donostia-san-sebastian",
    "promo": null,
    "n": 136
@@ -2820,7 +2820,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3.1km",
    "tags": [
     "Americana"
@@ -2828,8 +2828,8 @@
    "group": "Hamburguesas",
    "exotic": false,
    "status": "CLOSED",
-   "when": "Cerrado hasta mañana",
-   "next": 1795951800000,
+   "when": "Cerrado",
+   "next": null,
    "slug": "doctor-livingstone-san-sebastian",
    "promo": null,
    "n": 137
@@ -2859,7 +2859,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 4.99,
+   "fee": 5.58,
    "dist": "3.5km",
    "tags": [
     "Hamburguesas",
@@ -2867,9 +2867,9 @@
    ],
    "group": "Hamburguesas",
    "exotic": false,
-   "status": "OPEN",
-   "when": "",
-   "next": null,
+   "status": "SCHEDULABLE",
+   "when": "Programar para: 19:00",
+   "next": 1795975200000,
    "slug": "el-almacen-donostia-san-sebastian",
    "promo": "-25% en algunos productos",
    "n": 139
@@ -2879,7 +2879,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 3.99,
+   "fee": 4.58,
    "dist": "2.7km",
    "tags": [
     "Americana",
@@ -2899,7 +2899,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3.4km",
    "tags": [
     "India"
@@ -2908,7 +2908,7 @@
    "exotic": true,
    "status": "CLOSED",
    "when": "Cerrado hasta mañana",
-   "next": 1795950000000,
+   "next": 1796036400000,
    "slug": "food-house-san-sebastian",
    "promo": null,
    "n": 141
@@ -2918,7 +2918,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 3.99,
+   "fee": 4.58,
    "dist": "2.8km",
    "tags": [
     "Árabe",
@@ -2926,8 +2926,8 @@
    ],
    "group": "Turco / árabe",
    "exotic": true,
-   "status": "OPEN",
-   "when": "",
+   "status": "CLOSED",
+   "when": "Cerrado",
    "next": null,
    "slug": "ibaia-donostia",
    "promo": null,
@@ -2938,7 +2938,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 4.99,
+   "fee": 5.58,
    "dist": "4km",
    "tags": [
     "Americana",
@@ -2958,7 +2958,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3.2km",
    "tags": [
     "Asiática",
@@ -2979,7 +2979,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 2.99,
+   "fee": 3.36,
    "dist": "1.8km",
    "tags": [
     "Asiática"
@@ -2998,7 +2998,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 2.49,
+   "fee": 2.81,
    "dist": "1.4km",
    "tags": [
     "Española"
@@ -3017,7 +3017,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 3.99,
+   "fee": 4.43,
    "dist": "2.4km",
    "tags": [
     "Española"
@@ -3025,8 +3025,8 @@
    "group": "Mediterráneo / español",
    "exotic": false,
    "status": "SCHEDULABLE",
-   "when": "Programar para: Mañana",
-   "next": 1795951800000,
+   "when": "Programar para: Martes",
+   "next": 1796144400000,
    "slug": "la-tortilla-del-txamar-donostia-san-sebastian",
    "promo": null,
    "n": 147
@@ -3036,7 +3036,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 3.49,
+   "fee": 3.86,
    "dist": "1.9km",
    "tags": [
     "Árabe"
@@ -3045,7 +3045,7 @@
    "exotic": true,
    "status": "SCHEDULABLE",
    "when": "Programar para: Mañana",
-   "next": 1795977000000,
+   "next": 1796040000000,
    "slug": "mumbai-curry-san-sebastian",
    "promo": null,
    "n": 148
@@ -3055,7 +3055,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 3.99,
+   "fee": 4.58,
    "dist": "2.8km",
    "tags": [
     "Asiática",
@@ -3076,7 +3076,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 3.99,
+   "fee": 4.58,
    "dist": "2.7km",
    "tags": [
     "Americana",
@@ -3096,7 +3096,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3.4km",
    "tags": [
     "Pizza"
@@ -3105,7 +3105,7 @@
    "exotic": false,
    "status": "CLOSED",
    "when": "Cerrado hasta mañana",
-   "next": 1795950000000,
+   "next": 1796036400000,
    "slug": "pizza-fatta-san-sebastian",
    "promo": null,
    "n": 151
@@ -3115,7 +3115,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 4.49,
+   "fee": 5.08,
    "dist": "3.4km",
    "tags": [
     "Pizza"
@@ -3124,7 +3124,7 @@
    "exotic": false,
    "status": "SCHEDULABLE",
    "when": "Programar para: Mañana",
-   "next": 1795950000000,
+   "next": 1796036400000,
    "slug": "pizzeria-plaza-san-sebastian",
    "promo": null,
    "n": 152
@@ -3134,7 +3134,7 @@
    "rating": null,
    "rv": null,
    "rc": 0,
-   "fee": 2.49,
+   "fee": 2.81,
    "dist": "1.4km",
    "tags": [
     "Americana",
@@ -3167,7 +3167,7 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795951800000,
+   "next": 1796038200000,
    "promo": null,
    "slug": "je-casa-de-flame-fried-chicken-donostia-san-sebastian",
    "n": 154
@@ -3190,7 +3190,7 @@
    "exotic": true,
    "status": "OPEN",
    "when": "",
-   "next": 1795950000000,
+   "next": 1796036400000,
    "promo": "Ahorra un 15% • A partir de 25 €",
    "slug": "je-anaiakfastfoodarriberri",
    "n": 155
@@ -3299,6 +3299,7 @@
   "Burger King Okendo II",
   "Cinesa",
   "Domino's Pizza",
+  "Domino's Pizza Urbil",
   "Doña Chepina Desayunos",
   "East Crema Coffee",
   "Ebenezer",
@@ -3326,11 +3327,11 @@
   "Papa Johns Donosti",
   "Pastelería Paries",
   "Popeyes Urbil",
+  "Starbucks San Sebastian",
   "Taco Bell CC Garberá",
   "Telepizza",
   "Telepizza Hernani",
   "Telepizza Lasarte",
-  "Telepizza Sanse 3",
   "Torrons Vicens",
   "Tortillas La Isla",
   "Tropic Point",
